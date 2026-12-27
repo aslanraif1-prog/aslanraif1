@@ -10,4 +10,5 @@ Bursa Uludağ Üniversitesi **Bilgisayar Mühendisliği 1. sınıf** öğrencisi
 
 ## İletişim
 - **Konum:** Bursa, Türkiye
-- **LinkedIn:** [linkedin.com/in/KULLANICI-ADIN](https://linkedin.com/in/KULLANICI-ADIN)
+- **LinkedIn:** [linkedin.com/in/KULLANICI-ADIN]([https://linkedin.com/in/KULLANICI-ADIN](https://www.linkedin.com/in/raif-aslan-223037459/?trk=public-profile-join-page)
+- )
